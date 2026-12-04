@@ -1,4 +1,4 @@
-# Hey, I'm Saif! 👋
+# Hey, I'm Saif.
 
 ### Computer Engineering Student | Tech Enthusiast | Aspiring Engineer
 
