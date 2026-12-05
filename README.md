@@ -57,18 +57,19 @@ I'm **Saif** — a first-year Computer Engineering student at COMSATS University
 - **Personal Projects** — Learning by building, experimenting, and documenting my work.
 
 ---
-
 <div align="center">
 
 ### commit stream
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=lazysaif0&bg_color=000000&color=89CFF0&line=89CFF0&point=FFFFFF&area=true&area_color=172B40&hide_border=true&radius=16&custom_title=commit%20stream" />
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lazysaif0&theme=github_dark" />
 
 <br/><br/>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=lazysaif0&show_icons=true&hide_border=true&bg_color=000000&title_color=89CFF0&icon_color=89CFF0&text_color=c9d1d9" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=lazysaif0&show_icons=true&hide_border=true&bg_color=000000&title_color=89CFF0&icon_color=89CFF0&text_color=c9d1d9" />
 
-<br/><br/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lazysaif0&theme=github_dark" />
+
+</div>
 
 ---
 
