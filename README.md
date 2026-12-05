@@ -18,7 +18,7 @@
 
 ## whoami
 
-I'm **Saif** — a first-year Computer Engineering student at COMSATS University, Islamabad. I'm interested in embedded systems, robotics, IoT, and software development. I enjoy building hands-on projects, experimenting with Arduino, ESP32, and Raspberry Pi, and exploring how hardware and software come together to solve real-world problems. I'm continuously developing my programming, automation, and problem-solving skills through personal projects and practical experimentation.
+I'm **Saif** — a first-year Computer Engineering student at COMSATS University, Islamabad. I'm interested in embedded systems, robotics, IoT, and software development. I enjoy building hands-on projects, experimenting with Arduino, ESP32, and Raspberry Pi. I'm continuously developing my programming, automation, through personal projects and practical experimentation.
 
 <br/>
 
