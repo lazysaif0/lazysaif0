@@ -1,5 +1,4 @@
-```html
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:89CFF0&height=100&section=header&fontSize=64&fontAlignY=38&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:89CFF0&height=100&section=header&animation=fadeIn" />
 
 <div align="center">
 
@@ -11,15 +10,7 @@
 
 <br/><br/>
 
-<pre>
-   _____       _  __
-  / ___/____ _(_)/ /
-  \__ \/ __ `/ / / 
- ___/ / /_/ / / /  
-/____/\__,_/_/_/   
-</pre>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&size=15&pause=1200&color=89CFF0&center=true&vCenter=true&width=460&height=30&lines=%E2%96%B8+system+online+%E2%80%94+welcome_;%E2%96%B8+building+things+that+actually+work_;%E2%96%B8+explore%2C+experiment%2C+innovate)](https://github.com/lazysaif0)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&size=15&pause=1200&color=89CFF0&center=true&vCenter=true&width=460&height=30&lines=system+online+%E2%80%94+welcome_;building+things+that+actually+work;explore%2C+experiment%2C+innovate)](https://github.com/lazysaif0)
 
 </div>
 
@@ -98,4 +89,3 @@ I'm **Saif** — a first-year Computer Engineering student at COMSATS University
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:89CFF0,100:000000&height=100&section=footer" />
-```ter&animation=fadeIn" />
