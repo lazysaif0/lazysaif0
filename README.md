@@ -52,9 +52,9 @@ I'm **Saif** — a first-year Computer Engineering student at COMSATS University
 
 ## projects
 
-- **Obstacle Avoiding Car** — An Arduino-based autonomous car using an ultrasonic sensor, servo motor, motor driver, and DC motors.
-- **Arduino Experiments** — Exploring microcontrollers, sensors, motors, and hardware-software integration.
-- **Personal Projects** — Learning by building, experimenting, and documenting my work.
+- **obstacle avoiding car** — An Arduino-based autonomous car using an ultrasonic sensor, servo motor, motor driver, and DC motors.
+- **prompt vault** — A central hub for discovering prompts for ChatGPT, Claude, Gemini, and other AI assistants.
+- **mini projects** — like learning game dev, servo control, led circuit automation scripts with arduino uno and python
 
 ---
 <div align="center">
